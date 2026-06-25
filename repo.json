@@ -1,0 +1,15 @@
+{
+  "name": "resource-provider-rbac",
+  "description": "Defensive publication: boot-time resource-provider RBAC with path-scoped, wildcard role resolution for AI platforms",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "ai-agents",
+    "rbac",
+    "access-control",
+    "authorization",
+    "multi-tenant"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

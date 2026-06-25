@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Resource-Provider RBAC for Multi-Domain AI Platforms"
+abstract: >-
+  A technical defensive publication describing a resource-provider role-based
+  access control model for multi-domain AI-agent platforms. Each domain module
+  registers its own resource types and actions at boot into a central catalogue;
+  permissions are domain:resourceType:action tuples matched with per-axis
+  wildcards; role assignments bind typed principals — users, groups, API tokens,
+  and AI personas — to roles at scope paths; and authorization is resolved by
+  traversing the scope hierarchy from the queried path toward the root and
+  unioning the permission patterns of every assignment encountered. The
+  characterizing property is the resolver-invariant registration contract:
+  adding a domain, resource type, or action requires no change to the resolver,
+  schema, or roles. Published to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-06-25"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive-publication
+  - prior-art
+  - rbac
+  - access-control
+  - ai-agents
+  - authorization
+repository-code: "https://github.com/gusit-llc/resource-provider-rbac"

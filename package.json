@@ -1,0 +1,12 @@
+{
+  "name": "resource-provider-rbac",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation of resource-provider RBAC for multi-domain AI platforms.",
+  "type": "commonjs",
+  "license": "AGPL-3.0-or-later",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "private": true,
+  "scripts": {
+    "selfcheck": "node src/example.js"
+  }
+}
